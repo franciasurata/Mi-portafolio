@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Directorio - Next Locator" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <title>Directorio | Next Locator</title>
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="container nav-wrap">
+        <a class="brand" href="index.html">
+          <div class="badge">NL</div>
+          <div>Next Locator</div>
+        </a>
+
+        <ul class="nav">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a class="current" href="directory.html">Directorio</a></li>
+          <li><a href="submit.html">Publicar</a></li>
+          <li><a href="contact.html">Contacto</a></li>
+        </ul>
+      </div>
+    </header>
+
+    <main class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="title">Directorio</h2>
+          <p class="sub">
+            Búsqueda simple por nombre y categoría (demo estática para el
+            taller).
+          </p>
+        </div>
+
+        <div class="filters">
+          <input
+            class="input"
+            type="text"
+            placeholder="Buscar (ej: gimnasio, odontólogo, restaurante)"
+          />
+          <select>
+            <option>Categoría</option>
+            <option>Salud</option>
+            <option>Fitness</option>
+            <option>Comida</option>
+            <option>Servicios</option>
+          </select>
+          <select>
+            <option>Ciudad</option>
+            <option>Cali</option>
+            <option>Bogotá</option>
+            <option>Medellín</option>
+          </select>
+        </div>
+
+        <div class="grid">
+          <article class="card">
+            <h3>Gimnasio Barrio X</h3>
+            <p class="meta">Cali · Fitness · Clases grupales</p>
+            <span class="tag">Destacado</span>
+          </article>
+
+          <article class="card">
+            <h3>Odontología Sonrisa</h3>
+            <p class="meta">Cali · Salud · Atención por cita</p>
+            <span class="tag">Nuevo</span>
+          </article>
+
+          <article class="card">
+            <h3>Restaurante Sabor Local</h3>
+            <p class="meta">Cali · Comida · Menú del día</p>
+            <span class="tag">Recomendado</span>
+          </article>
+        </div>
+      </div>
+    </main>
+
+    <hr />
+    <footer class="footer">
+      <div class="container">
+        <small>© 2026 - Next Locator</small>
+      </div>
+    </footer>
+  </body>
+</html>

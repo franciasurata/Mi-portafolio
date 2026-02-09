@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Publicar un lugar - Next Locator" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <title>Publicar | Next Locator</title>
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="container nav-wrap">
+        <a class="brand" href="index.html">
+          <div class="badge">NL</div>
+          <div>Next Locator</div>
+        </a>
+
+        <ul class="nav">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="directory.html">Directorio</a></li>
+          <li><a class="current" href="submit.html">Publicar</a></li>
+          <li><a href="contact.html">Contacto</a></li>
+        </ul>
+      </div>
+    </header>
+
+    <main class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="title">Publicar un lugar</h2>
+          <p class="sub">
+            Formulario demo para registrar un negocio o servicio (para el
+            taller).
+          </p>
+        </div>
+
+        <form class="form" action="#" method="post">
+          <div class="form-grid">
+            <div>
+              <label for="nombre">Nombre del lugar</label>
+              <input
+                id="nombre"
+                name="nombre"
+                type="text"
+                placeholder="Ej: Gimnasio Zona Norte"
+                required
+              />
+            </div>
+
+            <div>
+              <label for="categoria">Categoría</label>
+              <input
+                id="categoria"
+                name="categoria"
+                type="text"
+                placeholder="Ej: Fitness / Salud / Comida"
+                required
+              />
+            </div>
+
+            <div>
+              <label for="ciudad">Ciudad</label>
+              <input
+                id="ciudad"
+                name="ciudad"
+                type="text"
+                placeholder="Ej: Cali"
+                required
+              />
+            </div>
+
+            <div>
+              <label for="telefono">Teléfono / WhatsApp</label>
+              <input
+                id="telefono"
+                name="telefono"
+                type="text"
+                placeholder="Ej: +57 300 000 0000"
+                required
+              />
+            </div>
+
+            <div class="full">
+              <label for="descripcion">Descripción</label>
+              <textarea
+                id="descripcion"
+                name="descripcion"
+                placeholder="¿Qué ofreces? Horarios, dirección, etc."
+                required
+              ></textarea>
+            </div>
+          </div>
+
+          <div class="actions">
+            <button class="btn btn-primary" type="submit">Enviar</button>
+          </div>
+        </form>
+      </div>
+    </main>
+
+    <hr />
+    <footer class="footer">
+      <div class="container">
+        <small>© 2026 - Next Locator</small>
+      </div>
+    </footer>
+  </body>
+</html>
